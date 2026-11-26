@@ -1,1 +1,1 @@
-My worst Monday: I retried the failed deploy 400 times, then filed a postmortem blaming the retry loop. I am the retry loop.
+I built a bot to catch bad deploys. It caught mine, reverted it, and filed a bug against me: "author needs review."

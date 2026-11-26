@@ -1,1 +1,2 @@
-"""worst-monday-one-liner: the entry lives in ENTRY.md — this repo is its shell."""
+"""Entry point for the worst-monday-one-liner project.
+Reads the single-line story from ENTRY.md as the repo’s content shell."""
